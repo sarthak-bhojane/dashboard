@@ -1,8 +1,9 @@
 Login Page using jwt
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8d1ed51b-ef1e-4329-867d-e061985ebed6" />
+
+<img width="1366" height="554" alt="Screenshot (749)" src="https://github.com/user-attachments/assets/6fe862c3-62f6-49a9-9aa2-186688a913ac" />
+
 
 
 Home Screen
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5576c085-85d5-4922-97eb-34d0ab16124a" />
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d47cb2e1-8ed7-48ba-8d6d-142b029c0066" />
 
+<img width="1366" height="543" alt="Screenshot (750)" src="https://github.com/user-attachments/assets/2418c2da-27fe-496b-9652-4da3e69941a7" />
